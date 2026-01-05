@@ -8,25 +8,25 @@ Below is a detailed, module‑wise note set for Andrew Ng’s Agentic AI course,
 **Goal:** Understand what makes AI “agentic” and why multi‑step workflows beat single prompts.
 
 - **What is Agentic AI?**
- - Systems where an AI **agent** can take actions over multiple steps, not just answer a single prompt.
- - Focus on workflows: perceive → decide → act → observe → iterate, often with external tools.
+   Systems where an AI **agent** can take actions over multiple steps, not just answer a single prompt.
+   Focus on workflows: perceive → decide → act → observe → iterate, often with external tools.
 
 - **Degrees of autonomy**
- - Assistant style: single or few prompts; human drives every step.
- - Semi‑autonomous: AI proposes plans and actions; human approves key steps.
- - Highly autonomous: AI executes plans, calls tools, and self‑corrects with minimal supervision.
+   Assistant style: single or few prompts; human drives every step.
+   Semi‑autonomous: AI proposes plans and actions; human approves key steps.
+   Highly autonomous: AI executes plans, calls tools, and self‑corrects with minimal supervision.
 
 - **Benefits of agentic AI**
  - Handles long, complex tasks (research, customer support, analytics) better than one‑shot prompts.
  - More reliable: you can insert checks, evaluations, and human‑in‑the‑loop.
 
 - **Agentic applications & task decomposition**
- - Decompose a business process into steps: gather data → analyze → synthesize → act → report.
- - Identify where LLMs are best (reasoning, summarizing) vs. where tools are best (search, databases, code, APIs).
+ Decompose a business process into steps: gather data → analyze → synthesize → act → report.
+ Identify where LLMs are best (reasoning, summarizing) vs. where tools are best (search, databases, code, APIs).
 
 - **Evaluation mindset from day one**
- - Always ask: how will this agent be evaluated and improved? (metrics, test cases, error analysis).
- - Evals become a core part of building and iterating on workflows.
+  Always ask: how will this agent be evaluated and improved? (metrics, test cases, error analysis).
+  Evals become a core part of building and iterating on workflows.
 
 ***
 
